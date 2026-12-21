@@ -2,8 +2,9 @@
 
 <div align="center">
 
-### .NET Backend Developer | ASP.NET Core & Web APIs
-### Clean Architecture • CQRS • Entity Framework Core • SQL Server
+### Software Engineer (.NET Backend Developer)
+### ASP.NET Core • Web APIs • Clean Architecture • CQRS
+### Entity Framework Core • SQL Server • LINQ • MediatR • RESTful APIs
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahmood-nasr)
 [![Email](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mahmoodnaasr@gmail.com)
