@@ -79,6 +79,7 @@ mahmoud = {
 ![Web API](https://img.shields.io/badge/Web_API-512BD4?style=for-the-badge)
 ![MediatR](https://img.shields.io/badge/MediatR-555555?style=for-the-badge)
 ![AutoMapper](https://img.shields.io/badge/AutoMapper-555555?style=for-the-badge)
+![FluentValidation](https://img.shields.io/badge/FluentValidation-555555?style=for-the-badge)
 
 **Languages**
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
@@ -98,7 +99,19 @@ mahmoud = {
 ![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-0A66C2?style=for-the-badge)
 ![CQRS](https://img.shields.io/badge/CQRS-555555?style=for-the-badge)
 ![Repository Pattern](https://img.shields.io/badge/Repository_Pattern-555555?style=for-the-badge)
+![Generic Repository](https://img.shields.io/badge/Generic_Repository-555555?style=for-the-badge)
 ![OOP](https://img.shields.io/badge/OOP-555555?style=for-the-badge)
+![Dependency Injection](https://img.shields.io/badge/Dependency_Injection-512BD4?style=for-the-badge)
+
+**Validation & Configuration**
+![Data Annotations](https://img.shields.io/badge/Data_Annotations-555555?style=for-the-badge)
+![Fluent API](https://img.shields.io/badge/Fluent_API-555555?style=for-the-badge)
+
+**API Features**
+![Localization](https://img.shields.io/badge/Localization-555555?style=for-the-badge)
+![Generic Pagination](https://img.shields.io/badge/Generic_Pagination-555555?style=for-the-badge)
+![Search & Ordering](https://img.shields.io/badge/Search_&_Ordering-555555?style=for-the-badge)
+![Global Exception Handling](https://img.shields.io/badge/Global_Exception_Handling-555555?style=for-the-badge)
 
 **Tools & Frontend Basics**
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
