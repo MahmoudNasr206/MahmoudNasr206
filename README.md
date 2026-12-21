@@ -22,11 +22,11 @@
 mahmoud = {
     "role"      : "Backend Developer | .NET & ASP.NET Core",
     "education" : "B.Sc. Computers & Artificial Intelligence - Helwan University (Graduated with Excellent)",
-    "focus"     : "RESTful APIs, Clean Architecture, CQRS, Entity Framework Core",
-    "currently" : "Building a School Management System API with ASP.NET Core 8 + Clean Architecture",
-    "stack"     : ["C#", ".NET 8", "ASP.NET Core", "EF Core", "SQL Server", "LINQ", "MediatR"],
+    "focus"     : "RESTful APIs, Clean Architecture, CQRS, Design Patterns, Entity Framework Core",
+    "currently" : "Building a School Management System API using ASP.NET Core 8, Clean Architecture, and advanced backend concepts",
+    "stack"     : ["C#", ".NET 8", "ASP.NET Core", "EF Core", "SQL Server", "LINQ", "MediatR", "AutoMapper", "FluentValidation"],
     "also_into" : ["RAG & LLM-based systems", "Data Structures & Algorithms", "Teaching & Mentoring"],
-    "goal"      : "Build scalable, maintainable, high-performance backend systems",
+    "goal"      : "Build scalable, maintainable, and high-performance backend systems",
     "fun_fact"  : "Also a Code Instructor & Teaching Assistant - I love breaking complex concepts into simple ones"
 }
 ```
@@ -38,7 +38,7 @@ mahmoud = {
 > Backend and AI systems built with clean, maintainable architecture (team projects are noted below).
 
 - 🏫 **[School Management System](https://github.com/MahmoudNasr206/SchoolProjectUsingCleanArchitecture)** *(Personal Project - Ongoing)*
-  Student Management Web API built with ASP.NET Core 8 and Clean Architecture. Uses EF Core (Code First) with SQL Server, Repository and Generic Repository patterns, and CQRS with MediatR. AutoMapper handles DTO/Entity mapping, with custom routing, centralized response handling, and input validation.
+  Student Management Web API built with ASP.NET Core 8 and Clean Architecture. Implements complete CRUD operations, Generic Repository Pattern, and CQRS using MediatR. Features Generic Pagination with Search, Ordering, and Metadata support, along with Localization, FluentValidation, Data Annotations, Fluent API configurations, AutoMapper, and centralized API response and exception handling. Uses Entity Framework Core (Code First) with SQL Server.
   ![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
   ![.NET](https://img.shields.io/badge/.NET_8-512BD4?style=flat&logo=dotnet&logoColor=white)
   ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
@@ -46,6 +46,9 @@ mahmoud = {
   ![CQRS](https://img.shields.io/badge/CQRS-555555?style=flat)
   ![MediatR](https://img.shields.io/badge/MediatR-555555?style=flat)
   ![AutoMapper](https://img.shields.io/badge/AutoMapper-555555?style=flat)
+  ![FluentValidation](https://img.shields.io/badge/FluentValidation-555555?style=flat)
+  ![LINQ](https://img.shields.io/badge/LINQ-512BD4?style=flat)
+  ![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-555555?style=flat)
 
 - 🧠 **[AI Mirror](https://github.com/anassaleh218/AI_Mirror)** *(Graduation Project - Team)*
   Multi-modal AI system that replicates a user's personality using LLaMA-4. Features a custom RAG pipeline with isolated FAISS vector stores for personalized, memory-aware responses, and a dual-server architecture (FastAPI + Node.js) for text and voice interaction.
